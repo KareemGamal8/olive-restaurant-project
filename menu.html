@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Menu | Olive & Oven Restaurant</title>
+    <meta
+      name="description"
+      content="Explore the handcrafted menu at Olive & Oven. Artisanal pizzas, juicy burgers, creamy pastas, handcrafted desserts and refreshing drinks."
+    />
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link 
+      rel="stylesheet" 
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" 
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" 
+      crossorigin="anonymous" 
+      referrerpolicy="no-referrer" 
+    />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ==========================================
+       GLOBAL NAVIGATION HEADER
+       ========================================== -->
+    <header class="site-header">
+      <div class="container navbar">
+        <!-- Restaurant Logo -->
+        <a href="index.html" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-utensils"></i></span>
+          <span>Olive & Oven</span>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav aria-label="Main Navigation">
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="menu.html" class="nav-link active">Menu</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li class="nav-btn">
+              <a href="menu.html" class="btn btn-primary btn-small">
+                <i class="fa-solid fa-basket-shopping"></i> Order Now
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==========================================
+         PAGE HEADER BANNER
+         ========================================== -->
+      <section class="page-header" aria-label="Menu Header">
+        <div class="container page-header-content">
+          <span class="eyebrow">OUR MENU</span>
+          <h1>Explore Our Menu</h1>
+          <p>
+            Fresh ingredients, bold flavors and dishes made to bring people
+            together.
+          </p>
+        </div>
+      </section>
+
+      <!-- ==========================================
+         MENU SECTION & CATEGORIES FILTER UI
+         ========================================== -->
+      <section class="section" aria-label="Food Categories and Menu Items">
+        <div class="container">
+          <!-- Category Navigation Buttons (UI Demonstration Layout) -->
+          <div class="category-nav-wrapper">
+            <div
+              class="category-nav"
+              role="tablist"
+              aria-label="Food Categories"
+            >
+              <button class="cat-btn active" type="button"><i class="fa-solid fa-border-all"></i> All</button>
+              <button class="cat-btn" type="button"><i class="fa-solid fa-pizza-slice"></i> Pizza</button>
+              <button class="cat-btn" type="button"><i class="fa-solid fa-burger"></i> Burgers</button>
+              <button class="cat-btn" type="button"><i class="fa-solid fa-bowl-food"></i> Pasta</button>
+              <button class="cat-btn" type="button"><i class="fa-solid fa-cake-candles"></i> Desserts</button>
+              <button class="cat-btn" type="button"><i class="fa-solid fa-glass-water"></i> Drinks</button>
+            </div>
+          </div>
+
+          <!-- 8-Item Food Card Grid -->
+          <div class="card-grid">
+            <!-- Item 1: Margherita Pizza -->
+            <article class="food-card">
+              <div class="food-card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=600&q=80"
+                  alt="Margherita Pizza with mozzarella and fresh basil leaves"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-card-content">
+                <span class="category-tag">Pizza</span>
+                <h3 class="food-card-title">Margherita Pizza</h3>
+                <p class="food-card-desc">
+                  Fresh mozzarella, tomato sauce, basil and olive oil.
+                </p>
+                <div class="food-card-footer">
+                  <span class="food-card-price">$12</span>
+                  <button type="button" class="btn btn-primary btn-small">
+                    <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 2: Pepperoni Pizza -->
+            <article class="food-card">
+              <div class="food-card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80"
+                  alt="Pepperoni Pizza on hand-tossed crust"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-card-content">
+                <span class="category-tag">Pizza</span>
+                <h3 class="food-card-title">Pepperoni Pizza</h3>
+                <p class="food-card-desc">
+                  Crisp pepperoni, mozzarella cheese and rich tomato sauce on
+                  hand-tossed dough.
+                </p>
+                <div class="food-card-footer">
+                  <span class="food-card-price">$14</span>
+                  <button type="button" class="btn btn-primary btn-small">
+                    <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 3: Classic Beef Burger -->
+            <article class="food-card">
+              <div class="food-card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+                  alt="Classic Beef Burger with cheddar cheese"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-card-content">
+                <span class="category-tag">Burgers</span>
+                <h3 class="food-card-title">Classic Beef Burger</h3>
+                <p class="food-card-desc">
+                  Grilled beef patty, melted cheddar, crisp lettuce, tomato and
+                  signature house sauce.
+                </p>
+                <div class="food-card-footer">
+                  <span class="food-card-price">$14</span>
+                  <button type="button" class="btn btn-primary btn-small">
+                    <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 4: Crispy Chicken Burger -->
+            <article class="food-card">
+              <div class="food-card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=600&q=80"
+                  alt="Crispy Chicken Burger with spicy mayo"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-card-content">
+                <span class="category-tag">Burgers</span>
+                <h3 class="food-card-title">Crispy Chicken Burger</h3>
+                <p class="food-card-desc">
+                  Golden crispy chicken fillet with fresh coleslaw, pickles and
+                  spicy mayo.
+                </p>
+                <div class="food-card-footer">
+                  <span class="food-card-price">$13</span>
+                  <button type="button" class="btn btn-primary btn-small">
+                    <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 5: Creamy Alfredo Pasta -->
+            <article class="food-card">
+              <div class="food-card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=600&q=80"
+                  alt="Creamy Fettuccine Alfredo Pasta with parmesan"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-card-content">
+                <span class="category-tag">Pasta</span>
+                <h3 class="food-card-title">Creamy Alfredo Pasta</h3>
+                <p class="food-card-desc">
+                  Fettuccine pasta tossed in a rich garlic parmesan cream sauce.
+                </p>
+                <div class="food-card-footer">
+                  <span class="food-card-price">$13</span>
+                  <button type="button" class="btn btn-primary btn-small">
+                    <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 6: Spicy Arrabbiata Pasta -->
+            <article class="food-card">
+              <div class="food-card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80"
+                  alt="Spicy Arrabbiata Pasta with rich tomato chili sauce"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-card-content">
+                <span class="category-tag">Pasta</span>
+                <h3 class="food-card-title">Spicy Arrabbiata Pasta</h3>
+                <p class="food-card-desc">
+                  Penne pasta tossed in a fiery garlic, tomato, and crushed red
+                  pepper sauce.
+                </p>
+                <div class="food-card-footer">
+                  <span class="food-card-price">$12</span>
+                  <button type="button" class="btn btn-primary btn-small">
+                    <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 7: Chocolate Lava Cake -->
+            <article class="food-card">
+              <div class="food-card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80"
+                  alt="Warm Chocolate Lava Cake with molten chocolate flow"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-card-content">
+                <span class="category-tag">Desserts</span>
+                <h3 class="food-card-title">Chocolate Lava Cake</h3>
+                <p class="food-card-desc">
+                  Warm dark chocolate cake featuring a rich molten chocolate
+                  center.
+                </p>
+                <div class="food-card-footer">
+                  <span class="food-card-price">$8</span>
+                  <button type="button" class="btn btn-primary btn-small">
+                    <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 8: Fresh Lemonade -->
+            <article class="food-card">
+              <div class="food-card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80"
+                  alt="Cold Fresh Lemonade with mint leaves and ice"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-card-content">
+                <span class="category-tag">Drinks</span>
+                <h3 class="food-card-title">Fresh Lemonade</h3>
+                <p class="food-card-desc">
+                  Freshly squeezed lemons blended with mint leaves and a touch
+                  of cane sugar.
+                </p>
+                <div class="food-card-footer">
+                  <span class="food-card-price">$5</span>
+                  <button type="button" class="btn btn-primary btn-small">
+                    <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==========================================
+       GLOBAL FOOTER
+       ========================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Column 1: Brand Info -->
+          <div class="footer-col footer-about">
+            <a
+              href="index.html"
+              class="logo"
+              style="color: #ffffff; margin-bottom: 1rem"
+            >
+              <span class="logo-icon"><i class="fa-solid fa-utensils"></i></span>
+              <span>Olive & Oven</span>
+            </a>
+            <p>
+              Serving artisanal meals made from fresh, locally sourced
+              ingredients in a warm and welcoming setting.
+            </p>
+          </div>
+
+          <!-- Column 2: Quick Links -->
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="index.html#about">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Contact Information -->
+          <div class="footer-col footer-contact">
+            <h4>Contact Us</h4>
+            <address>
+              <p><i class="fa-solid fa-location-dot"></i> 123 Main Street, Cityville</p>
+              <p><i class="fa-solid fa-phone"></i> +1 234 567 890</p>
+              <p><i class="fa-solid fa-envelope"></i> hello@oliveandoven.com</p>
+            </address>
+          </div>
+
+          <!-- Column 4: Social Media -->
+          <div class="footer-col">
+            <h4>Follow Us</h4>
+            <ul class="footer-links">
+              <li>
+                <a
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                ><i class="fa-brands fa-instagram"></i> Instagram</a>
+              </li>
+              <li>
+                <a
+                  href="https://facebook.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                ><i class="fa-brands fa-facebook"></i> Facebook</a>
+              </li>
+              <li>
+                <a
+                  href="https://twitter.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                ><i class="fa-brands fa-x-twitter"></i> Twitter</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Copyright Bar -->
+        <div class="footer-bottom">
+          <p>&copy; 2026 Olive & Oven. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
